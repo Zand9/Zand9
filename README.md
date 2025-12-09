@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Hej!
 
-<!--
-**Zand9/Zand9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Webbutvecklare 🚀
 
-Here are some ideas to get you started:
+Jag är en student inom webbprogrammering men gör även lite sidoprojekt, kika nedan för mer info!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Mina tekniker
+
+Jag jobbar främst med följande tekniker och verktyg:
+
+| Kategori | Tekniker & Verktyg |
+| :--- | :--- |
+| **Frontend** | HTML, CSS, JavaScript |
+| **Backend** | Python, NodeJS |
+| **Databaser** | MySQL |
+| **Verktyg** | Git |
+
+---
+
+## 🌟 Projekt i fokus
+
+Här är några av mina senaste projekt och vad jag jobbar med just nu:
+
+* **[Portfolio](https://maxsandgren.se):** Självpresentation och utställning av mina tjänster.
+
+---
+
+## 💬 Hitta mig
+
+Jag är alltid öppen för nya utmaningar. Tveka inte att höra av dig!
+
+* **🌍 Webbplats:** [Portfolio](https://maxsandgren.se)
+* **📧 Email:** [Maila mig](mailto:msandgren97@gmail.com)
+* **🔗 LinkedIn:** [Min LinkedIn](https://www.linkedin.com/in/max-sandgren-286864345/)
+
+---
